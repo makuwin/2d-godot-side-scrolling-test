@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dnvag6bhptoxx"]
+
+[ext_resource type="FontFile" uid="uid://8jdjpyx64xc6" path="res://font/monogram.ttf" id="1_mlf6e"]
+
+[node name="GameScene" type="Node" unique_id=336236245]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1232290941]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1088526571]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -276.0
+offset_top = -25.5
+offset_right = 276.0
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_mlf6e")
+theme_override_font_sizes/font_size = 64
+text = "This is the game scene!"

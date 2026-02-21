@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dm8k30ao5a2ok"]
+
+[ext_resource type="FontFile" uid="uid://8jdjpyx64xc6" path="res://font/monogram.ttf" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://dpbcmjlhlyi7p" path="res://main_menu.gd" id="1_7vrkn"]
+
+[node name="MainMenu" type="CanvasLayer" unique_id=2119637959]
+script = ExtResource("1_7vrkn")
+
+[node name="Title" type="Label" parent="." unique_id=978077332]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -120.0
+offset_top = 139.0
+offset_right = 120.0
+offset_bottom = 190.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_06t4h")
+theme_override_font_sizes/font_size = 64
+text = "Game Title"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="." unique_id=43254361]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -124.0
+offset_top = -220.0
+offset_right = 124.0
+offset_bottom = -161.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("1_06t4h")
+theme_override_font_sizes/font_size = 64
+text = "Start Game"
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]

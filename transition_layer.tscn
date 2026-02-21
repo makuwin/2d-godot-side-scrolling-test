@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dov1mcuuj06b4"]
+
+[ext_resource type="Script" uid="uid://8jmeuk8emkue" path="res://transition_layer.gd" id="1_uhckl"]
+
+[node name="TransitionLayer" type="CanvasLayer" unique_id=133879027]
+layer = 999
+script = ExtResource("1_uhckl")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2059384267]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.06666667, 0.12156863, 0.20784314, 1)
